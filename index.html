@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Лабораторная работа № 10 — jQuery</title>
+    <link rel="stylesheet" href="lab10.css">
+</head>
+<body>
+
+    <!-- ЗАДАНИЕ 1: список дел -->
+    <section class="task">
+        <h1 id="pageTitle">Мой список дел</h1>
+
+        <ul id="todoList">
+            <li>Купить продукты</li>
+            <li>Сделать лабораторную работу</li>
+            <li>Прочитать книгу</li>
+            <li>Позвонить другу</li>
+            <li>Погулять с собакой</li>
+        </ul>
+
+        <button id="changeBtn">Обновить список</button>
+    </section>
+
+    <!-- ЗАДАНИЕ 2: форма -->
+    <section class="task">
+        <h2>Форма</h2>
+
+        <form id="myForm">
+            <label for="userName">Имя</label>
+            <input type="text" id="userName" placeholder="Введите имя">
+
+            <label for="userPass">Пароль</label>
+            <input type="password" id="userPass" placeholder="Введите пароль">
+
+            <button type="submit" id="sendBtn">Отправить</button>
+        </form>
+
+        <!-- Сюда jQuery выведет приветствие -->
+        <div id="greeting"></div>
+    </section>
+
+    <!-- 1. Сначала подключаем библиотеку jQuery через CDN -->
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <!-- 2. Потом наш скрипт (он использует jQuery, поэтому идёт после него) -->
+    <script src="lab10.js"></script>
+
+</body>
+</html>
